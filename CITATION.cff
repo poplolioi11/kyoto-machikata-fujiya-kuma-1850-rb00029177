@@ -1,0 +1,39 @@
+{
+  "cff-version": "1.2.0",
+  "type": "dataset",
+  "title": "京都大學附屬圖書館藏《寺請状之叓（ふじ屋くま）》包紙及本紙（嘉永三年，RB00029177） / A Kyoto temple certificate for Fujiya Kuma and its wrapper, 1850 (Kyoto University Main Library, RB00029177)",
+  "version": "0.2.0",
+  "authors": [
+    {
+      "family-names": "Chu",
+      "given-names": "Chen-Yu",
+      "orcid": "https://orcid.org/0009-0003-9738-6914"
+    }
+  ],
+  "message": "請引用版本、影幅和欄號。 Cite version, canvas and column ID.",
+  "keywords": [
+    "寺請狀",
+    "清浄菴",
+    "Fujiya Kuma",
+    "Urban tenancy",
+    "京都町方文書",
+    "京都大學附屬圖書館",
+    "江戶時代",
+    "戶籍史",
+    "寺請制度",
+    "日本社會史",
+    "日文手稿",
+    "數位人文",
+    "Kyoto town documents",
+    "Temple registration",
+    "Tokugawa Japan",
+    "Japanese manuscripts",
+    "Historical demography",
+    "Kyoto University Main Library",
+    "Digital humanities",
+    "TEI P5"
+  ],
+  "license": "CC-BY-4.0",
+  "abstract": "A wrapper marked 寺請状 accompanies a certificate from a Kyoto temple. The certificate records the religious affiliation of a tenant and describes how the temple would respond to an accusation affecting the household and town. The transcription distinguishes the wrapper, the main clauses, smaller writing and the address beside the temple signature. It flags a difficult reading of the date and the tenant’s name.",
+  "url": "https://github.com/poplolioi11/kyoto-machikata-fujiya-kuma-1850-rb00029177"
+}

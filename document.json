@@ -1,0 +1,476 @@
+{
+  "title": "京都大學附屬圖書館藏《寺請状之叓（ふじ屋くま）》包紙及本紙（嘉永三年，RB00029177） / A Kyoto temple certificate for Fujiya Kuma and its wrapper, 1850 (Kyoto University Main Library, RB00029177)",
+  "version": "0.2.0",
+  "catalogue": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00029177",
+  "manifest": "https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00029177/manifest.json",
+  "creator": "Chu, Chen-Yu",
+  "review": "AI-assisted image collation, no full human collation",
+  "pages": [
+    {
+      "id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00029177/canvas/p1",
+      "label": "p001 包紙 · Wrapper",
+      "image_sha256": "a1b50bf573f15e3bb548d6a4e81fe5619df632e8f79cd5cc6e7c54222ed66c4e",
+      "source_image": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00029177%2FRB00029177_00001_0.ptif/full/!2000,2000/0/default.jpg",
+      "size": [
+        1569,
+        2000
+      ],
+      "state": "reviewed",
+      "columns": [
+        {
+          "id": "p001-c01",
+          "location": "左側中段",
+          "layer": "正文",
+          "text": "寺請状",
+          "annotated": "寺請状",
+          "in_reading": true,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "editorial_note": "寺字較濃，請字言旁與右側分寫，末字較淡。"
+        },
+        {
+          "id": "p001-c02",
+          "location": "左下紅框及框下",
+          "layer": "館籤",
+          "text": "京都町方文書　GB 374　キ 1　F-102　京大附図",
+          "annotated": "京都町方文書　GB 374　キ 1　F-102　京大附図",
+          "in_reading": false,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "editorial_note": "放大可見第四格鉛筆書號，末列在框外。"
+        }
+      ],
+      "layout": "包紙單面，左側題簽式墨書一行，左下紅框館籤。兩者間有折痕，中部及右側無另行正文。核對原尺寸題字、館籤及紙邊，不錄尺規。"
+    },
+    {
+      "id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00029177/canvas/p2",
+      "label": "p002 寺請狀 · Certificate",
+      "image_sha256": "0ea031d7a754a0fcf6e708a6b6b90c955ed19684898675770ef069684bd7d250",
+      "source_image": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00029177%2FRB00029177_00002_0.ptif/full/!2000,2000/0/default.jpg",
+      "size": [
+        2000,
+        1446
+      ],
+      "state": "reviewed",
+      "columns": [
+        {
+          "id": "p002-c01",
+          "location": "右一低題",
+          "layer": "正文",
+          "text": "寺請状之事",
+          "annotated": "寺請状之〖事〗",
+          "in_reading": true,
+          "uncertainties": [
+            {
+              "offset": 4,
+              "length": 1,
+              "candidates": [
+                "事"
+              ],
+              "reason": "末字兩讀作事，館題作叓，末筆斜長。"
+            }
+          ],
+          "gaps": [],
+          "marks": [],
+          "editorial_note": "末字兩讀作事，館題作叓，末筆斜長。"
+        },
+        {
+          "id": "p002-c02",
+          "location": "右下背透",
+          "layer": "館籤",
+          "text": "〔館籤反向透影〕",
+          "annotated": "〔館籤反向透影〕",
+          "in_reading": false,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "editorial_note": "薄紙後見淡框數格，未據包紙補字。"
+        },
+        {
+          "id": "p002-c03",
+          "location": "右二",
+          "layer": "正文",
+          "text": "一　下立賣通猪熊西江入丁河内屋佐七殿",
+          "annotated": "一　下立賣通〖猪熊〗西〖江入〗丁〖河内屋佐〗七殿",
+          "in_reading": true,
+          "uncertainties": [
+            {
+              "offset": 6,
+              "length": 2,
+              "candidates": [
+                "猪熊"
+              ],
+              "reason": "西、丁間連筆，末段七殿可辨，戶主據館題與屋下左側筆畫暫列。"
+            },
+            {
+              "offset": 9,
+              "length": 2,
+              "candidates": [
+                "江入"
+              ],
+              "reason": "西、丁間連筆，末段七殿可辨，戶主據館題與屋下左側筆畫暫列。"
+            },
+            {
+              "offset": 12,
+              "length": 4,
+              "candidates": [
+                "河内屋佐"
+              ],
+              "reason": "西、丁間連筆，末段七殿可辨，戶主據館題與屋下左側筆畫暫列。"
+            }
+          ],
+          "gaps": [],
+          "marks": [],
+          "editorial_note": "西、丁間連筆，末段七殿可辨，戶主據館題與屋下左側筆畫暫列。"
+        },
+        {
+          "id": "p002-c04",
+          "location": "右三",
+          "layer": "正文",
+          "text": "家〔ニ〕ふじ屋くまと申仁借宅仕候",
+          "annotated": "家〔〖ニ〗〕〖ふじ屋くま〗と申仁借宅仕〖候〗",
+          "in_reading": true,
+          "uncertainties": [
+            {
+              "offset": 2,
+              "length": 1,
+              "candidates": [
+                "ニ"
+              ],
+              "reason": "家下小字右移，後見濃墨重筆。人名疑讀詳校記。末字與下行申之間語氣待考。"
+            },
+            {
+              "offset": 4,
+              "length": 5,
+              "candidates": [
+                "ふじ屋くま"
+              ],
+              "reason": "家下小字右移，後見濃墨重筆。人名疑讀詳校記。末字與下行申之間語氣待考。"
+            },
+            {
+              "offset": 15,
+              "length": 1,
+              "candidates": [
+                "候"
+              ],
+              "reason": "家下小字右移，後見濃墨重筆。人名疑讀詳校記。末字與下行申之間語氣待考。"
+            }
+          ],
+          "gaps": [],
+          "marks": [],
+          "editorial_note": "家下小字右移，後見濃墨重筆。人名疑讀詳校記。末字與下行申之間語氣待考。"
+        },
+        {
+          "id": "p002-c05",
+          "location": "右四",
+          "layer": "正文",
+          "text": "申候宗旨者代々當寺檀那〔ニ〕紛",
+          "annotated": "申〖候〗宗旨〖者〗代々〖當〗寺檀那〔ニ〕紛",
+          "in_reading": true,
+          "uncertainties": [
+            {
+              "offset": 1,
+              "length": 1,
+              "candidates": [
+                "候"
+              ],
+              "reason": "申下短連筆亦有以讀。代下見重文符，紛右上見小字。"
+            },
+            {
+              "offset": 4,
+              "length": 1,
+              "candidates": [
+                "者"
+              ],
+              "reason": "申下短連筆亦有以讀。代下見重文符，紛右上見小字。"
+            },
+            {
+              "offset": 7,
+              "length": 1,
+              "candidates": [
+                "當"
+              ],
+              "reason": "申下短連筆亦有以讀。代下見重文符，紛右上見小字。"
+            }
+          ],
+          "gaps": [],
+          "marks": [],
+          "editorial_note": "申下短連筆亦有以讀。代下見重文符，紛右上見小字。"
+        },
+        {
+          "id": "p002-c06",
+          "location": "右五",
+          "layer": "正文",
+          "text": "無御座候別而",
+          "annotated": "無御座候別而",
+          "in_reading": true,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "editorial_note": "本行短，別字右豎長引，餘白至下端。"
+        },
+        {
+          "id": "p002-c07",
+          "location": "右六",
+          "layer": "正文",
+          "text": "御公儀御法度之切支丹邪宗〔と〕",
+          "annotated": "御公儀御法度之切支丹〖邪宗〗〔〖と〗〕",
+          "in_reading": true,
+          "uncertainties": [
+            {
+              "offset": 10,
+              "length": 2,
+              "candidates": [
+                "邪宗"
+              ],
+              "reason": "丹下兩字連筆，另讀宗門。末見左移小字。"
+            },
+            {
+              "offset": 13,
+              "length": 1,
+              "candidates": [
+                "と"
+              ],
+              "reason": "丹下兩字連筆，另讀宗門。末見左移小字。"
+            }
+          ],
+          "gaps": [],
+          "marks": [],
+          "editorial_note": "丹下兩字連筆，另讀宗門。末見左移小字。"
+        },
+        {
+          "id": "p002-c08",
+          "location": "右七",
+          "layer": "正文",
+          "text": "申訴人於有之者拙寺罷出急度",
+          "annotated": "申〖訴〗人於有之者拙寺〖罷出急度〗",
+          "in_reading": true,
+          "uncertainties": [
+            {
+              "offset": 1,
+              "length": 1,
+              "candidates": [
+                "訴"
+              ],
+              "reason": "申下原擬所，亦有訴讀。末四字緊縮，墨色轉淡。"
+            },
+            {
+              "offset": 9,
+              "length": 4,
+              "candidates": [
+                "罷出急度"
+              ],
+              "reason": "申下原擬所，亦有訴讀。末四字緊縮，墨色轉淡。"
+            }
+          ],
+          "gaps": [],
+          "marks": [],
+          "editorial_note": "申下原擬所，亦有訴讀。末四字緊縮，墨色轉淡。"
+        },
+        {
+          "id": "p002-c09",
+          "location": "右八",
+          "layer": "正文",
+          "text": "言明可申上町中家主〔へ〕少も御難",
+          "annotated": "〖言〗明可申上町中家主〔へ〕少も御難",
+          "in_reading": true,
+          "uncertainties": [
+            {
+              "offset": 0,
+              "length": 1,
+              "candidates": [
+                "言"
+              ],
+              "reason": "首字似言亦擬申。町字濃，中、家、主偏淡，主下小字右移。"
+            }
+          ],
+          "gaps": [],
+          "marks": [],
+          "editorial_note": "首字似言亦擬申。町字濃，中、家、主偏淡，主下小字右移。"
+        },
+        {
+          "id": "p002-c10",
+          "location": "右九",
+          "layer": "正文",
+          "text": "掛申間敷候為後日之宗旨",
+          "annotated": "掛申間敷候為後日之宗旨",
+          "in_reading": true,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "editorial_note": "掛下淡筆與為字濃墨有別，行末旨後換欄。"
+        },
+        {
+          "id": "p002-c11",
+          "location": "右十",
+          "layer": "正文",
+          "text": "請状依而如件",
+          "annotated": "請状依而如件",
+          "in_reading": true,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "editorial_note": "承前欄宗旨，末筆直下，未入署名。"
+        },
+        {
+          "id": "p002-c12",
+          "location": "年記右",
+          "layer": "正文",
+          "text": "嘉永三戌年",
+          "annotated": "嘉永〖三〗〖戌〗年",
+          "in_reading": true,
+          "uncertainties": [
+            {
+              "offset": 2,
+              "length": 1,
+              "candidates": [
+                "三"
+              ],
+              "reason": "兩讀均作二酉。原尺寸見戈形斜筆，參照館定年份暫列三戌。"
+            },
+            {
+              "offset": 3,
+              "length": 1,
+              "candidates": [
+                "戌"
+              ],
+              "reason": "兩讀均作二酉。原尺寸見戈形斜筆，參照館定年份暫列三戌。"
+            }
+          ],
+          "gaps": [],
+          "marks": [],
+          "editorial_note": "兩讀均作二酉。原尺寸見戈形斜筆，參照館定年份暫列三戌。"
+        },
+        {
+          "id": "p002-c13",
+          "location": "年記左",
+          "layer": "正文",
+          "text": "五月",
+          "annotated": "五月",
+          "in_reading": true,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "editorial_note": "五在年號左下，與月連成短行。"
+        },
+        {
+          "id": "p002-c14",
+          "location": "署名右一",
+          "layer": "正文",
+          "text": "本願寺御門跡末",
+          "annotated": "本願寺御門〖跡〗末",
+          "in_reading": true,
+          "uncertainties": [
+            {
+              "offset": 5,
+              "length": 1,
+              "candidates": [
+                "跡"
+              ],
+              "reason": "本字起筆低，門下淡筆依館註及末字位置暫錄。"
+            }
+          ],
+          "gaps": [],
+          "marks": [],
+          "editorial_note": "本字起筆低，門下淡筆依館註及末字位置暫錄。"
+        },
+        {
+          "id": "p002-c15",
+          "location": "署名右二",
+          "layer": "正文",
+          "text": "仁和寺海道千本東江入丁",
+          "annotated": "仁和寺海道千本東〖江〗入丁",
+          "in_reading": true,
+          "uncertainties": [
+            {
+              "offset": 8,
+              "length": 1,
+              "candidates": [
+                "江"
+              ],
+              "reason": "海見水旁，東下細筆亦有へ讀。"
+            }
+          ],
+          "gaps": [],
+          "marks": [],
+          "editorial_note": "海見水旁，東下細筆亦有へ讀。"
+        },
+        {
+          "id": "p002-c16",
+          "location": "署名",
+          "layer": "正文",
+          "text": "清浄菴",
+          "annotated": "清浄〖菴〗",
+          "in_reading": true,
+          "uncertainties": [
+            {
+              "offset": 2,
+              "length": 1,
+              "candidates": [
+                "菴"
+              ],
+              "reason": "末字上方橫筆疑為艸頭。原讀作庵，館註有菴、庵兩形。"
+            }
+          ],
+          "gaps": [],
+          "marks": [],
+          "editorial_note": "末字上方橫筆疑為艸頭。原讀作庵，館註有菴、庵兩形。"
+        },
+        {
+          "id": "p002-c17",
+          "location": "署名下",
+          "layer": "印記",
+          "text": "〔墨印〕",
+          "annotated": "〔墨印〕",
+          "in_reading": false,
+          "uncertainties": [],
+          "gaps": [
+            {
+              "offset": 0,
+              "extent": "unknown",
+              "reason": "外緣近圓，裏有方框。印文、字數未定。"
+            }
+          ],
+          "marks": [],
+          "editorial_note": "外緣近圓，裏有方框。印文、字數未定。"
+        },
+        {
+          "id": "p002-c18",
+          "location": "宛名右",
+          "layer": "正文",
+          "text": "年寄",
+          "annotated": "年寄",
+          "in_reading": true,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "editorial_note": "二字深墨，年字豎筆較長。"
+        },
+        {
+          "id": "p002-c19",
+          "location": "宛名左",
+          "layer": "正文",
+          "text": "町中〔へ参ル〕",
+          "annotated": "町中〔へ参〖ル〗〕",
+          "in_reading": true,
+          "uncertainties": [
+            {
+              "offset": 5,
+              "length": 1,
+              "candidates": [
+                "ル"
+              ],
+              "reason": "町中下另有小字，末筆似片假名，亦可能是連筆。"
+            }
+          ],
+          "gaps": [],
+          "marks": [],
+          "editorial_note": "町中下另有小字，末筆似片假名，亦可能是連筆。"
+        }
+      ],
+      "layout": "正文右起，低題後九行，年記雙行較高，署名前兩行小字另起。重核淡墨、右下透影、印框及最左宛名下小字。原尺寸核對住所、人名、年記與署名。"
+    }
+  ]
+}
